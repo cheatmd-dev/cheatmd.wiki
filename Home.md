@@ -1,1 +1,38 @@
 # CheatMD
+
+Executable Markdown cheatsheets. Write readable docs, run interactive commands.
+
+## Install
+
+```bash
+go install github.com/gubarz/cheatmd/cmd/cheatmd@latest
+```
+
+## Quick Start
+
+```bash
+cheatmd                    # Browse current directory
+cheatmd ~/cheats           # Browse specific directory
+cheatmd -q "docker"        # Start with search query
+cheatmd --history          # Re-run from execution history
+cheatmd --lint ~/cheats    # Check cheats for syntax/reference issues
+cheatmd dump ~/cheats      # Dump parsed cheat metadata as JSON
+```
+
+## Documentation
+
+| Page | Description |
+|------|-------------|
+| [[Writing Cheats]] | How to write your first cheat - headings, code blocks, and the `<!-- cheat -->` metadata block |
+| [[Variables]] | Prompt, shell, and literal variables - the three `var` forms and how they drive the picker |
+| [[Selector Options]] | `--header`, `--delimiter`, `--column`, `--select-column`, `--map` - controlling the picker display and return value |
+| [[Conditionals]] | `if` / `fi` blocks for branching variable definitions based on earlier choices |
+| [[Modules]] | `export` / `import` for reusable variable definitions shared across cheats |
+| [[Chains]] | Multi-step ordered workflows that advance one cheat per launch |
+| [[Tags]] | Five sources of tags and how they fold into search |
+| [[Path Completion]] | `Tab`-driven filesystem completion while resolving variables |
+| [[Configuration]] | `cheatmd.yaml` reference - output modes, key bindings, variable syntax |
+| [[Shell Integration]] | Shell widget, tmux split, and Zellij floating pane setups |
+| [[Linting]] | `--lint` validation of DSL syntax, references, chains, and variables |
+| [[Dump]] | `dump` subcommand for exporting cheat metadata as JSON or CSV |
+| [[Recipes]] | Copy-pasteable patterns for common use cases |
