@@ -77,7 +77,7 @@ apply.
 
 ## Linting
 
-The [[Linting|linter]] validates conditional syntax:
+The [[Linting]] validates conditional syntax:
 
 - Mismatched `if` without `fi`
 - Missing `$` prefix on the condition variable

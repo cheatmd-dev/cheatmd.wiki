@@ -121,7 +121,7 @@ and `$namespace` are available without listing each import.
 ## Rules
 
 - Module names must be **unique** across your entire cheats path. Duplicate
-  exports are reported on load and flagged by the [[Linting|linter]].
+  exports are reported on load and flagged by the [[Linting]].
 - An `import` that doesn't resolve to any exported module is an error.
 - Modules can import other modules - nested imports resolve transitively.
 

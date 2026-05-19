@@ -72,7 +72,7 @@ cheatmd chain reset release  # Reset one chain
 
 ## Linting
 
-The [[Linting|linter]] checks for:
+The [[Linting]] checks for:
 
 - Missing steps (e.g., chain has step 1 and 3 but no 2)
 - Duplicate step numbers within the same chain
