@@ -17,6 +17,7 @@ cheatmd -q "docker"        # Start with search query
 cheatmd --history          # Re-run from execution history
 cheatmd --lint ~/cheats    # Check cheats for syntax/reference issues
 cheatmd dump ~/cheats      # Dump parsed cheat metadata as JSON
+cheatmd compose "command"  # Compose a new cheat template from a raw command
 ```
 
 ## Documentation
@@ -35,4 +36,5 @@ cheatmd dump ~/cheats      # Dump parsed cheat metadata as JSON
 | [[Shell Integration]] | Shell widget, tmux split, and Zellij floating pane setups |
 | [[Linting]] | `--lint` validation of DSL syntax, references, chains, and variables |
 | [[Dump]] | `dump` subcommand for exporting cheat metadata as JSON or CSV |
+| [[Compose]] | `compose` subcommand to templatize raw commands into cheats |
 | [[Recipes]] | Copy-pasteable patterns for common use cases |

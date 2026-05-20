@@ -24,6 +24,7 @@ that contain spaces.
 | `--column N` | Show column `N` (1-indexed) in the picker *(display only)* |
 | `--select-column N` | Return column `N` (1-indexed) as the value |
 | `--map "cmd"` | Pipe the selected value through `cmd` via stdin |
+| `--multi` | Enable multi-select using `Space` to toggle checkboxes |
 
 ## `--header`
 
@@ -81,6 +82,21 @@ var lower  = printf 'A\nB\nC' --- --map "tr '[:upper:]' '[:lower:]'"
 
 `aws s3 ls` outputs `2024-01-15 12:00:00 my-bucket` per line. `--map`
 extracts just the bucket name.
+
+## `--multi`
+
+Enables selecting multiple options from a single variable prompt. This allows users to build up a list of values.
+
+```text
+var ports = echo -e "80\n443\n8080" --- --multi --delimiter ,
+```
+
+When `--multi` is provided:
+1. The picker list renders interactive `[x]` and `[ ]` checkboxes.
+2. The user can press `Space` to toggle an option.
+3. The user can press `Enter` to confirm their selections.
+
+If multiple options are selected, they are mapped (if `--map` is used) and joined together using the `--delimiter` character. If `--delimiter` is empty, they will be joined with a comma (`,`) by default.
 
 ## Combining options
 
