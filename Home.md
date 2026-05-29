@@ -18,7 +18,14 @@ cheatmd --history          # Re-run from execution history
 cheatmd --lint ~/cheats    # Check cheats for syntax/reference issues
 cheatmd dump ~/cheats      # Dump parsed cheat metadata as JSON
 cheatmd compose "command"  # Compose a new cheat template from a raw command
+cheatmd convert tldr tar.md -o tar.md
 ```
+
+## Editor Extensions
+
+- [VS Code](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-vscode) - syntax highlighting, completion, and CodeLens execution.
+- [Neovim](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-neovim) - syntax highlighting, completion, and `:CheatMDRun`.
+- [Obsidian](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-obsidian) - inline run buttons, lint status, execution results, and variable autocomplete.
 
 ## Documentation
 
@@ -37,5 +44,6 @@ cheatmd compose "command"  # Compose a new cheat template from a raw command
 | [[Linting]] | `--lint` validation of DSL syntax, references, chains, and variables |
 | [[Dump]] | `dump` subcommand for exporting cheat metadata as JSON or CSV |
 | [[Compose]] | `compose` subcommand to templatize raw commands into cheats |
+| [[Convert]] | `convert` subcommand to import navi, tldr, and cheat/cheatsheets collections |
 | [[Headless Mode]] | `--headless` programmatic interface using JSON-RPC over stdio |
 | [[Recipes]] | Copy-pasteable patterns for common use cases |
