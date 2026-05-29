@@ -37,4 +37,5 @@ cheatmd compose "command"  # Compose a new cheat template from a raw command
 | [[Linting]] | `--lint` validation of DSL syntax, references, chains, and variables |
 | [[Dump]] | `dump` subcommand for exporting cheat metadata as JSON or CSV |
 | [[Compose]] | `compose` subcommand to templatize raw commands into cheats |
+| [[Headless Mode]] | `--headless` programmatic interface using JSON-RPC over stdio |
 | [[Recipes]] | Copy-pasteable patterns for common use cases |
