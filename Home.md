@@ -31,6 +31,7 @@ cheatmd convert tldr tar.md -o tar.md
 
 | Page | Description |
 |------|-------------|
+| [[Getting Started]] | First-run setup - creating a config and installing starter cheat packs from the registry |
 | [[Writing Cheats]] | How to write your first cheat - headings, code blocks, and the `<!-- cheat -->` metadata block |
 | [[Variables]] | Prompt, shell, and literal variables - the three `var` forms and how they drive the picker |
 | [[Selector Options]] | `--header`, `--delimiter`, `--column`, `--select-column`, `--map` - controlling the picker display and return value |
