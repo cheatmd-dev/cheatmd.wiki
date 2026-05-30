@@ -5,7 +5,7 @@ Executable Markdown cheatsheets. Write readable docs, run interactive commands.
 ## Install
 
 ```bash
-go install github.com/gubarz/cheatmd/cmd/cheatmd@latest
+go install github.com/cheatmd-dev/cheatmd/cmd/cheatmd@latest
 ```
 
 ## Quick Start
@@ -23,9 +23,9 @@ cheatmd convert tldr tar.md -o tar.md
 
 ## Editor Extensions
 
-- [VS Code](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-vscode) - syntax highlighting, completion, and CodeLens execution.
-- [Neovim](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-neovim) - syntax highlighting, completion, and `:CheatMDRun`.
-- [Obsidian](https://github.com/gubarz/cheatmd/tree/main/cheatmd.ext/cheatmd-obsidian) - inline run buttons, lint status, execution results, and variable autocomplete.
+- [VS Code](https://github.com/cheatmd-dev/cheatmd-vscode) - syntax highlighting, completion, and CodeLens execution.
+- [Neovim](https://github.com/cheatmd-dev/cheatmd-neovim) - syntax highlighting, completion, and `:CheatMDRun`.
+- [Obsidian](https://github.com/cheatmd-dev/cheatmd-obsidian) - inline run buttons, lint status, execution results, and variable autocomplete.
 
 ## Documentation
 
