@@ -41,6 +41,7 @@ cheatmd convert tldr tar.md -o tar.md
 | [[Tags]] | Five sources of tags and how they fold into search |
 | [[Path Completion]] | `Tab`-driven filesystem completion while resolving variables |
 | [[Configuration]] | `cheatmd.yaml` reference - output modes, key bindings, variable syntax |
+| [[Environment Variables]] | `SHELL`, `XDG_DATA_HOME`, `HISTFILE`, and the `CHEATMD_*` overrides for every config key |
 | [[Shell Integration]] | Shell widget, tmux split, and Zellij floating pane setups |
 | [[Linting]] | `--lint` validation of DSL syntax, references, chains, and variables |
 | [[Dump]] | `dump` subcommand for exporting cheat metadata as JSON or CSV |
