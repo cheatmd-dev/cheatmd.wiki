@@ -18,6 +18,9 @@ docker ps
   the picker as a description.
 - That's it - this cheat is runnable with no metadata.
 
+> NOTE: By default with the config, this will not show up in your cheats unless 
+> you set `require_cheat_block: false` in your config
+
 ## Adding variables
 
 When a command contains `$name` references, CheatMD prompts for values before
